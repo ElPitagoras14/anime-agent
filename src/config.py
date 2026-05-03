@@ -3,15 +3,21 @@ from dotenv import find_dotenv
 
 
 class GeneralSettings(BaseSettings):
-    OPENAI_API_KEY: str
-    LANGCHAIN_TRACING_V2: str
+    LANGCHAIN_TRACING_V2: bool
     LANGCHAIN_API_KEY: str
     LANGCHAIN_PROJECT: str
     LANGSMITH_ENDPOINT: str
 
-    APP_MODEL: str = "gpt-5-nano"
-    APP_TEMPERATURE: float = 0.5
-    APP_PROVIDER: str = "openai"
+    MODEL_PROVIDER: str
+    MODEL_TEMPERATURE: str
+
+    OPENAI_API_KEY: str
+    OPENAI_MODEL: str
+
+    OLLAMA_BASE_URL: str = "http://localhost:11434"
+    OLLANA_MODEL: str
+    
+    BRAVE_PATH: str
 
     model_config = SettingsConfigDict(
         env_file=find_dotenv(filename=".env", usecwd=True),

@@ -1,0 +1,12 @@
+services:
+  ani-agent:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      - PYTHONUNBUFFERED=1
+      - BRAVE_PATH=/usr/bin/brave-browser

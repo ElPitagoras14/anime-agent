@@ -1,0 +1,37 @@
+/* Custom Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a2e;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4a4a6a;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6a6a8a;
+}
+
+/* Firefox scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #4a4a6a #1a1a2e;
+}
+
+/* Dark theme adjustments */
+.dark {
+  --scrollbar-thumb: #4a4a6a;
+  --scrollbar-track: #1a1a2e;
+}
+
+/* Light theme adjustments */
+:root {
+  --scrollbar-thumb: #888;
+  --scrollbar-track: #f0f0f0;
+}
