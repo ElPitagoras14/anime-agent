@@ -29,6 +29,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 COPY src/ ./src/
 COPY src/chainlit.md ./chainlit.md
 COPY src/.chainlit ./.chainlit
+COPY src/public/ ./public/
 COPY data/ ./data/
 
 EXPOSE 8000
