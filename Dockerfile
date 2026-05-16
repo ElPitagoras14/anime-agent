@@ -29,7 +29,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 COPY src/ ./src/
 COPY src/chainlit.md ./chainlit.md
 COPY src/.chainlit ./.chainlit
-COPY .env ./
+COPY data/ ./data/
 
 EXPOSE 8000
 CMD ["chainlit", "run", "src/app.py", "--host", "0.0.0.0", "--port", "8000"]
